@@ -31,7 +31,7 @@ This is the layer that sits around the roles: the [agent-identity-kit](https://g
 
 - [agent-identity-kit](https://github.com/3loveljw2/agent-identity-kit) — role definitions (identity reviewers)
 - [skill-development-sop](https://github.com/3loveljw2/skill-development-sop) — the SOP for building a skill
-- Articles: [Why "AI reviews AI" doesn't work](https://dev.to/3loveljw2/why-ai-reviews-ai-doesnt-work-and-what-to-split-instead-4e8o) · [A skill is a product, not a prompt snippet](https://dev.to/3loveljw2/a-skill-is-a-product-not-a-prompt-snippet-an-eight-stage-sop-3a9i)
+- Articles: [Why "AI reviews AI" doesn't work](https://dev.to/3loveljw2/why-ai-reviews-ai-doesnt-work-and-what-to-split-instead-4e8o) · [A skill is a product, not a prompt snippet](https://dev.to/3loveljw2/a-skill-is-a-product-not-a-prompt-snippet-an-eight-stage-sop-3a9i) · [The review layer has one more seat than the diagram shows](https://dev.to/3loveljw2/the-review-layer-has-one-more-seat-than-the-diagram-shows-337m)
 
 ## License
 
