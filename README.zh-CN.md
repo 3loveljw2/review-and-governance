@@ -31,7 +31,7 @@ AI Agent 做出来的东西怎么被评审、怎么裁决、怎么分级——�
 
 - [agent-identity-kit](https://github.com/3loveljw2/agent-identity-kit) —— 角色定义（身份评审）
 - [skill-development-sop](https://github.com/3loveljw2/skill-development-sop) —— 技能开发 SOP
-- 文章：[Why "AI reviews AI" doesn't work](https://dev.to/3loveljw2/why-ai-reviews-ai-doesnt-work-and-what-to-split-instead-4e8o) · [A skill is a product, not a prompt snippet](https://dev.to/3loveljw2/a-skill-is-a-product-not-a-prompt-snippet-an-eight-stage-sop-3a9i)
+- 文章：[Why "AI reviews AI" doesn't work](https://dev.to/3loveljw2/why-ai-reviews-ai-doesnt-work-and-what-to-split-instead-4e8o) · [A skill is a product, not a prompt snippet](https://dev.to/3loveljw2/a-skill-is-a-product-not-a-prompt-snippet-an-eight-stage-sop-3a9i) · [The review layer has one more seat than the diagram shows](https://dev.to/3loveljw2/the-review-layer-has-one-more-seat-than-the-diagram-shows-337m)
 
 ## 许可
 
